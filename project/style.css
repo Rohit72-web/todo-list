@@ -98,6 +98,37 @@ button:hover {
     color: var(--completed-color);
 }
 
+/* Priority badge styles */
+.priority-badge {
+    margin-left: 1rem;
+    padding: 0.2em 0.7em;
+    border-radius: 12px;
+    font-size: 0.85em;
+    font-weight: bold;
+    color: #fff;
+    display: inline-block;
+}
+.priority-badge.low {
+    background: #7ed957;
+}
+.priority-badge.medium {
+    background: #f7b731;
+}
+.priority-badge.high {
+    background: #eb3b5a;
+}
+
+/* Due date styles */
+.due-date {
+    margin-left: 1rem;
+    font-size: 0.85em;
+    color: #555;
+}
+.due-date.overdue {
+    color: #eb3b5a;
+    font-weight: bold;
+}
+
 .todo-item input[type="checkbox"] {
     margin-right: 1rem;
     cursor: pointer;

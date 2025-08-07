@@ -1,6 +1,8 @@
 export class TodoItem {
-    constructor(text, completed = false) {
+    constructor(text, priority = 'low', dueDate = '', completed = false) {
         this.text = text;
+        this.priority = priority;
+        this.dueDate = dueDate;
         this.completed = completed;
     }
 

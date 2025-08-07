@@ -17,11 +17,19 @@ taskInput.addEventListener('keypress', (e) => {
 });
 clearCompletedBtn.addEventListener('click', () => todoList.clearCompleted());
 
+
+const priorityInput = document.getElementById('priorityInput');
+const dueDateInput = document.getElementById('dueDateInput');
+
 function addTask() {
     const text = taskInput.value.trim();
+    const priority = priorityInput.value;
+    const dueDate = dueDateInput.value;
     if (text) {
-        todoList.addTodo(text);
+        todoList.addTodo(text, priority, dueDate);
         taskInput.value = '';
+        priorityInput.value = 'low';
+        dueDateInput.value = '';
     }
 }
 
